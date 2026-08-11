@@ -1,0 +1,55 @@
+body {
+    font-family: sans-serif;
+}
+header{
+    border: 5px solid blue;
+    border-radius: 10px ;
+    padding: 7px;    
+}
+header a{
+    text-decoration:none;
+    color: white;
+    background-color: blue;
+    border:  1px solid blue;
+    border-radius: 5px ;
+    padding: 5px;
+    margin: 5px;    
+}
+h1{
+    color: blueviolet;
+    text-align: center;    
+}
+footer{
+    background-color:green;    
+}
+footer p{
+    background-color: white;
+}
+nav{
+    background-color: green;
+}
+nav a{
+    text-decoration: none;
+    font-size: 20px;
+    margin: 20px;
+    color: white;
+}
+select{
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid green;
+    font-size: 20px;
+}
+select option{
+    color: blue;
+}
+.prodykt{
+background-color: lightgreen ;
+    
+}
+h2{
+    color: blue;
+}
+main p{
+    margin: 5px;
+}
